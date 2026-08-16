@@ -1,0 +1,17 @@
+# Build output
+target/
+
+# Maven wrapper
+.mvn/
+mvnw
+mvnw.cmd
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.i
